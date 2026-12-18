@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+src/_shadow_kernel.so
+.DS_Store
+logs/
